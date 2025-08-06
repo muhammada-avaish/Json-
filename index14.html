@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JSON Tutorial: Basics & Usage</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 2rem;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    h1, h2, h3 {
+      color: #007acc;
+    }
+    h1 {
+      border-bottom: 3px solid #007acc;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.2rem;
+    }
+    pre {
+      background: #2d2d2d;
+      color: #000000;
+      padding: 1rem;
+      overflow-x: auto;
+      border-radius: 5px;
+      font-family: Consolas, Monaco, monospace;
+    }
+    code {
+      background: #f0f0f0;
+      color: #222;
+      padding: 2px 4px;
+      border-radius: 3px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 0.9rem;
+    }
+    ul {
+      margin-left: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+<h1>JSON Tutorial: Basics & Usage</h1>
+
+<h2>1. What is JSON?</h2>
+<p>JSON (JavaScript Object Notation) is a lightweight data format used for storing and exchanging data. It is easy for humans to read and write, and easy for machines to parse and generate.</p>
+
+<h2>2. JSON Syntax</h2>
+<ul>
+  <li>Data is written as <strong>key/value pairs</strong></li>
+  <li>Keys are strings enclosed in double quotes</li>
+  <li>Values can be strings, numbers, booleans, arrays, objects, or null</li>
+  <li>Objects are wrapped in curly braces <code>{}</code></li>
+  <li>Arrays are wrapped in square brackets <code>[]</code></li>
+</ul>
+
+<h3>Example JSON Object:</h3>
+<pre><code>{
+  "name": "Ahmad",
+  "age": 25,
+  "isStudent": false,
+  "hobbies": ["reading", "coding", "gaming"],
+  "address": {
+    "city": "Dubai",
+    "country": "UAE"
+  }
+}
+</code></pre>
+
+<h2>3. Using JSON in JavaScript</h2>
+
+<h3>Convert JSON string to JavaScript object:</h3>
+<pre><code>const jsonString = '{"name":"Ahmad","age":25}';
+const obj = JSON.parse(jsonString);
+console.log(obj.name); // Ahmad
+</code></pre>
+
+<h3>Convert JavaScript object to JSON string:</h3>
+<pre><code>const user = { name: "Ahmad", age: 25 };
+const jsonStr = JSON.stringify(user);
+console.log(jsonStr); // '{"name":"Ahmad","age":25}'
+</code></pre>
+
+<h2>4. Common Use Cases</h2>
+<ul>
+  <li>Sending data between client and server (AJAX, REST APIs)</li>
+  <li>Configuration files</li>
+  <li>Storing data locally (localStorage, files)</li>
+</ul>
+
+<h2>5. Important Notes</h2>
+<ul>
+  <li>JSON keys must be double-quoted strings</li>
+  <li>JSON does not allow functions or undefined</li>
+  <li>Use <code>JSON.parse()</code> to convert JSON text to JavaScript</li>
+  <li>Use <code>JSON.stringify()</code> to convert JavaScript objects to JSON text</li>
+</ul>
+
+<hr />
+<p style="text-align:center; font-style:italic;">End of JSON Tutorial</p>
+
+</body>
+</html>
